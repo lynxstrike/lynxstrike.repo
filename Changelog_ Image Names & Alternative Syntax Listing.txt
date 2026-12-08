@@ -141,6 +141,7 @@ Amuse Soft Entertainment
 Amuse, Inc.
 Amusement Park Films
 ANCINE
+Angel
 Angel Studios
 Anova Pictures
 Antena 3
@@ -510,6 +511,7 @@ Damai Entertainment
 Dan Curtis Productions
 Daniel Wilson Productions
 Dapur Film
+Dark Age Cinema
 Darkstar Pictures
 David Brown Productions
 David Foster Productions
@@ -731,6 +733,7 @@ FX Productions
 FX_HD
 FXNow
 Färdmars Film
+GAGA Corporation
 GagaOOLala
 Galafilm Productions
 Galeria Alaska Productions
@@ -1490,6 +1493,8 @@ Ruutu
 RUV
 RVK Studios
 RÚV
+S4 C
+S4_C
 Saarlandischer Rundfunk
 Saarlandischer Rundfunk (SR)
 Saarländischer Rundfunk
