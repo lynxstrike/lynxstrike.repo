@@ -115,6 +115,7 @@ Alligator Inc
 Almeida Theatre
 Alter Ego Entertainment
 Alter Ego Pictures
+Altered Innocence
 Amazon Freevee
 Amazon MGM
 Amazon MGM Studios
@@ -836,6 +837,7 @@ Hwy61
 Hype Film
 Hyperobject Industries
 IAC Films
+Icelandic Film Centre
 Idea(L)
 Ideaman Studios
 IDN Pictures
@@ -1011,6 +1013,8 @@ Les Films de Pierre
 Les Films du Clan
 Les Films du Fleuve
 Les films du Worso
+Les Films Pelleas
+Les Films Pelléas
 Les Films Seville
 Les Films Séville
 Les Productions Artistes Associes
@@ -1038,6 +1042,7 @@ Loap
 Local Films
 Lolafilms
 LOLflix
+Londra Films
 Lopez-Li Films
 Lord Miller
 Lorry
@@ -1489,6 +1494,7 @@ RTP1
 RTÉ One
 RTÉ Two
 Ruckus Film Works
+Ruckus Films
 Rumble Fish Productions
 Russia-1
 Russia-2
